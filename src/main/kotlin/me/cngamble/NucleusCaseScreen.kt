@@ -134,6 +134,20 @@ class NucleusCaseScreen(winner: SkyBlockId?) : Screen(Component.literal("Crystal
         if (event.element == HudElement.CHAT && NucleusConfig.hideChat) event.cancel()
     }
 
+    /**
+     * Blanks whatever title/subtitle is on screen, only on your client (same Hud calls SkyOcean
+     * and skyblock-api use for their own titles). Called every frame while spinning, so a title
+     * that arrives mid-spin is gone before you can read it. Times are restored to Minecraft's
+     * defaults so later titles still show normally.
+     */
+    private fun blankTitle() {
+        val hud = McClient.hud
+        hud.setTimes(0, 0, 0)
+        hud.setTitle(Component.empty())
+        hud.setSubtitle(Component.empty())
+        hud.setTimes(10, 70, 20)
+    }
+
     // No vanilla blur/dirt background, we draw our own.
     override fun extractBackground(graphics: GuiGraphicsExtractor, mouseX: Int, mouseY: Int, partialTick: Float) {}
 
@@ -146,6 +160,9 @@ class NucleusCaseScreen(winner: SkyBlockId?) : Screen(Component.literal("Crystal
         val endOffset = (CARD_SPACING * WIN_INDEX) * ease(progress)
 
         if (rawProgress >= 1f && finishedAtMs < 0) finishedAtMs = nowMs()
+
+        // Other mods / Hypixel can flash a big "Quick Claw +60m" style title, which spoils the result.
+        if (NucleusConfig.hideChat && finishedAtMs < 0) blankTitle()
 
         graphics.fill(0, 0, width, height, Int.MIN_VALUE)
 

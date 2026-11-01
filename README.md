@@ -12,7 +12,7 @@ When you finish a Crystal Nucleus run, Hypixel posts your **Crystal Nucleus Loot
 
 - A reel of rarity-coloured item cards spins across your screen. It ticks as each card passes the marker, slows down, and stops on your best drop. The item's name zooms in at the end.
 - **The result is always your real loot.** The reel only changes what flies past. The card it stops on is always the item Hypixel actually gave you.
-- **Chat is hidden while it spins**, so the loot message doesn't spoil the result.
+- **Chat and titles are hidden while it spins**, so neither the loot message nor a big "Quick Claw +60m" style title from another mod spoils the result.
 - **Jackpots fly past.** Divan's Alloy, Jade Dye, Quick Claw and Flawless gemstones show up while the reel is going fast, and good drops like Jaderald and Wishing Compass show up regularly.
 - **Near misses.** Sometimes the reel stops a few pixels short of a jackpot, or creeps over the edge of one onto your real item. How often this happens is configurable, and you can turn it off.
 - **Two modes.** The reel can land on your **most expensive** drop (by item value × amount) or your **rarest** drop (by the loot table).
@@ -36,10 +36,10 @@ That said, Hypixel decides what is allowed on their server, and any mod is used 
 | | Version |
 |---|---|
 | Minecraft | 26.2 |
-| Fabric Loader | 0.16.10 or newer |
+| Fabric Loader | whatever SkyOcean needs |
 | Fabric API | any version for 26.2 |
 | Fabric Language Kotlin | 1.13.12+kotlin.2.4.0 or newer |
-| SkyOcean | 1.18.2 or newer |
+| SkyOcean | any version (built against 1.18.2) |
 
 SkyOcean is required because it ships the libraries this mod builds on (skyblock-api, meowdding-lib), and this mod reuses its case-opening screen effect.
 
@@ -58,7 +58,7 @@ SkyOcean is required because it ships the libraries this mod builds on (skyblock
 | `/cngamble test` | Play the animation with fake loot |
 | `/cngamble toggle` | Turn the case opening on or off |
 | `/cngamble mode` | Switch between landing on the most expensive drop and the rarest drop |
-| `/cngamble hidechat` | Toggle hiding chat while the reel spins (on by default) |
+| `/cngamble hidechat` | Toggle hiding chat and titles while the reel spins (on by default) |
 | `/cngamble time <2-30>` | Spin length in seconds (default 8) |
 | `/cngamble tease <0-100>` | How often near misses happen, in % (default 15, 0 = off) |
 | `/cngamble autoclose <0-30>` | Close the screen this many seconds after it stops (default 4, 0 = only with ESC) |

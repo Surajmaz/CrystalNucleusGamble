@@ -30,7 +30,7 @@ object NucleusCommands {
             then("hidechat") {
                 callback {
                     NucleusConfig.hideChat = !NucleusConfig.hideChat
-                    NucleusChat.send("Hide chat while rolling is now ${onOff(NucleusConfig.hideChat)}.")
+                    NucleusChat.send("Hiding chat and titles while rolling is now ${onOff(NucleusConfig.hideChat)}.")
                 }
             }
 
@@ -77,10 +77,10 @@ object NucleusCommands {
         NucleusChat.send("Crystal Nucleus Gamble", ChatFormatting.LIGHT_PURPLE)
         NucleusChat.send(" Enabled: ${onOff(NucleusConfig.enabled)}  (/cngamble toggle)")
         NucleusChat.send(" Lands on: ${NucleusConfig.mode.label}  (/cngamble mode)")
-        NucleusChat.send(" Hide chat: ${onOff(NucleusConfig.hideChat)}  (/cngamble hidechat)")
+        NucleusChat.send(" Hide chat & titles: ${onOff(NucleusConfig.hideChat)}  (/cngamble hidechat)")
         NucleusChat.send(" Spin time: ${NucleusConfig.spinSeconds}s  (/cngamble time <2-30>)")
         NucleusChat.send(" Near misses: ${NucleusConfig.teaseChance}% of spins  (/cngamble tease <0-100>)")
-        NucleusChat.send(" Auto close:${NucleusConfig.autoCloseSeconds}s  (/cngamble autoclose <0-30>)")
+        NucleusChat.send(" Auto close: ${NucleusConfig.autoCloseSeconds}s  (/cngamble autoclose <0-30>)")
         NucleusChat.send(" Try it: /cngamble test", ChatFormatting.YELLOW)
     }
 }

@@ -17,17 +17,19 @@ When you finish a Crystal Nucleus run, Hypixel posts your **Crystal Nucleus Loot
 - **Near misses.** Sometimes the reel stops a few pixels short of a jackpot, or creeps over the edge of one onto your real item. How often this happens is configurable, and you can turn it off.
 - **Two modes.** The reel can land on your **most expensive** drop (by item value × amount) or your **rarest** drop (by the loot table).
 - **Test mode.** `/cngamble test` plays the animation with realistic fake loot, so you can try it without doing a run.
+- **Warp to Nucleus key (optional).** A keybind that runs `/warp nucleus` for you, but only while you're already in the Crystal Hollows. It's unbound by default; set it under Options → Controls → Crystal Nucleus Gamble. You need the Crystal Nucleus travel scroll for the warp to work.
 
 ## Is it safe?
 
 The mod is built to be as harmless as possible:
 
-- **It doesn't touch packets.** Nothing is sent, read, cancelled or modified at the network level.
+- **It doesn't touch packets.** Nothing is read, cancelled or modified at the network level, and the case opening sends nothing at all.
+- **One exception, and only if you use it:** the warp key. Each press sends `/warp nucleus`, the same normal chat command Minecraft sends when you type it yourself. One press is one command; nothing is sent automatically, and there's a 3-second cooldown. If you never bind the key, the mod never sends anything.
 - **It has no mixins**, so it doesn't change any of Minecraft's code.
 - **Its only input** is chat lines your game already shows you, read through SkyBlockAPI's chat event and never cancelled or changed.
 - **Its only outputs** are a screen and sounds on your own client, plus lines added to your own chat box.
 - **`/cngamble` is a client command**, so it never reaches the server.
-- **No automation and no gameplay advantage.** The animation only plays after the loot is already yours.
+- **No automation and no gameplay advantage.** The animation only plays after the loot is already yours, and nothing ever happens without you pressing a key. There's deliberately no "auto warp".
 
 That said, Hypixel decides what is allowed on their server, and any mod is used at your own risk.
 

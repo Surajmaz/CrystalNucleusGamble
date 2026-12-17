@@ -37,11 +37,11 @@ That said, Hypixel decides what is allowed on their server, and any mod is used 
 
 | | Version |
 |---|---|
-| Minecraft | 26.2 |
+| Minecraft | 26.3 |
 | Fabric Loader | whatever SkyOcean needs |
-| Fabric API | any version for 26.2 |
+| Fabric API | any version for 26.3 |
 | Fabric Language Kotlin | 1.13.12+kotlin.2.4.0 or newer |
-| SkyOcean | any version (built against 1.18.2) |
+| SkyOcean | any version (built against 1.19.0) |
 
 SkyOcean is required because it ships the libraries this mod builds on (skyblock-api, meowdding-lib), and this mod reuses its case-opening screen effect.
 

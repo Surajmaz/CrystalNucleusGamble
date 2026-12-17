@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalnucleusgamble",
+  "version": "1.0.0",
+  "name": "Crystal Nucleus Gamble",
+  "description": "CS:GO style case opening for your Crystal Nucleus loot. Purely visual and client side: it only reads the loot message in chat and draws an animation. Built on SkyOcean.",
+  "authors": [
+    "Robert"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "value": "me.cngamble.CrystalNucleusGamble",
+        "adapter": "kotlin"
+      }
+    ]
+  },
+  "depends": {
+    "skyocean": "*"
+  }
+}
